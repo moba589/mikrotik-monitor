@@ -1,22 +1,23 @@
 {
-  "updated_at": "02/12/2026, 22:00:40",
+  "updated_at": "02/12/2026, 22:09:59",
   "r2_down": false,
   "r2_status": {
     "name": "Mikrotik #2 - PECHS",
     "all_down": false,
-    "checked_at": "02/12/2026, 22:00:40",
+    "checked_at": "02/12/2026, 22:09:59",
     "up_hosts": [
-      {
-        "label": "Optome",
-        "ip": "113.203.193.201",
-        "ms": 277
-      },
       {
         "label": "Storm Fiber",
         "ip": "103.245.193.137",
-        "ms": 296
+        "ms": 294
       }
     ],
-    "down_hosts": []
+    "down_hosts": [
+      {
+        "label": "Optome",
+        "ip": "113.203.193.201",
+        "error": "Port closed (code 11) (Failed after 3 attempts)"
+      }
+    ]
   }
 }
