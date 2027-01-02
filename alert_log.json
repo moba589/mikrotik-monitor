@@ -1,20 +1,20 @@
 {
-  "updated_at": "02/01/2027, 17:00:21",
+  "updated_at": "02/01/2027, 17:30:16",
   "r2_down": false,
   "r2_status": {
     "name": "Mikrotik #2 - PECHS",
     "all_down": false,
-    "checked_at": "02/01/2027, 17:00:21",
+    "checked_at": "02/01/2027, 17:30:16",
     "up_hosts": [
       {
         "label": "Optome",
         "ip": "113.203.193.201",
-        "ms": 240
+        "ms": 1247
       },
       {
         "label": "Storm Fiber",
         "ip": "103.245.193.137",
-        "ms": 252
+        "ms": 190
       }
     ],
     "down_hosts": []
